@@ -10,6 +10,12 @@ This file is a comprehensive blog post titled "Understanding Generics: Building 
 ### blog-2.md
 This file contains a detailed blog post titled "Mastering the Four Pillars of OOP in TypeScript: Writing Cleaner and Scalable Code". It explores the core principles of Object-Oriented Programming (OOP) in TypeScript: Encapsulation, Abstraction, Inheritance, and Polymorphism. Each pillar is explained with code examples, and the post discusses how these principles help in building maintainable and scalable applications, using a real-world healthcare system as an example.
 
+### blog-3.md
+This file is a comprehensive blog post titled "Why `any` Is Considered a Type Safety Hole and Why `unknown` Is the Safer Alternative in TypeScript". It discusses the differences between `any` and `unknown` types, explaining why `any` compromises type safety and how `unknown` enforces safer practices through type narrowing. The post includes examples of common pitfalls with `any` and safer alternatives using `unknown`, along with real-world scenarios like API responses.
+
+### blog-4.md
+This file contains a detailed blog post titled "How `Pick` and `Omit` Utility Types Help Keep TypeScript Code DRY and Maintainable". It explores TypeScript's `Pick` and `Omit` utility types, demonstrating how they allow creating specialized types from existing interfaces without duplication. The post covers syntax, examples, and benefits for maintaining DRY (Don't Repeat Yourself) principles in large-scale applications, including real-world use cases in API responses and forms.
+
 ### solutions.ts
 This TypeScript file provides solutions to various programming problems, showcasing different language features:
 
